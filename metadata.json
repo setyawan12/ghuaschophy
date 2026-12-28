@@ -1,0 +1,5 @@
+{
+  "name": "NIK Data Entry Assistant",
+  "description": "A productivity tool to streamline repetitive data entry by providing random NIK and Name pairs. It integrates with Firebase Firestore to track usage and avoid re-using limited NIKs within the current month.",
+  "requestFramePermissions": []
+}
